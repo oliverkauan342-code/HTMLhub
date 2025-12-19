@@ -1,0 +1,8 @@
+{
+  "name": "HTMLhub",
+  "description": "A modern platform for publishing and playing HTML, CSS, and JavaScript games directly in your browser. Features AI-powered description generation and a seamless dark-mode experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
